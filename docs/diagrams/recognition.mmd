@@ -1,0 +1,11 @@
+flowchart TD
+    A["Browser webcam streams video via WebRTC"] --> B["PyAV converts each frame to BGR"]
+    B --> C{"AWS config enabled?"}
+    C -- Yes --> D["JPEG-encode and search every 10th frame"]
+    D --> E["Rekognition returns at most one match using threshold 80"]
+    E --> F["Resolve user_ID from the cache or RDS"]
+    C -- No --> G["InsightFace extracts local face embeddings on CPU"]
+    G --> H["Compare against enrolled embeddings using cosine similarity"]
+    F --> I["Draw box and label and buffer observations"]
+    H --> I
+    I --> J["Return annotated frames to the browser"]

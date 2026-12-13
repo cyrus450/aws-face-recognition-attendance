@@ -1,0 +1,29 @@
+# Local configuration and credentials
+/.env
+/.env.*
+!/.env.example
+/aws_config.json
+/config.yaml
+/.streamlit/secrets.toml
+/.aws/
+*.pem
+*.key
+
+# Attendance data, biometric captures and model downloads
+/local_redis_db.pkl
+/face_embedding.txt
+/simulated_logs.txt
+/Screenshots/
+/insightface_model/
+*.onnx
+*.pkl
+*.sqlite*
+*.log
+
+# Python and OS artifacts
+/.venv*/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

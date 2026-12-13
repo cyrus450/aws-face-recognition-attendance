@@ -1,0 +1,13 @@
+flowchart TD
+    A["Enter name and role, capture one webcam still"] --> B{"AWS config enabled?"}
+    B -- Yes --> C["Insert profile into RDS users"]
+    C --> D["Upload user_ID.jpg to private S3"]
+    D --> E["Index one face with Rekognition"]
+    E --> F{"Face indexed?"}
+    F -- Yes --> G["Show registration success"]
+    F -- "Empty face records" --> H["Delete inserted row and S3 object"]
+    B -- No --> I["Decode image and extract one InsightFace embedding"]
+    I --> J{"Embedding available?"}
+    J -- Yes --> K["Store float32 bytes under name@role"]
+    K --> G
+    J -- No --> L["Show no-face or model error"]

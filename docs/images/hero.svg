@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
+  <title id="t">Face Recognition Attendance</title>
+  <desc id="d">An AWS cloud portfolio project for webcam check-ins and attendance reporting.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101c33"/><stop offset="1" stop-color="#091325"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#34518a" stop-opacity=".62"/><stop offset="1" stop-color="#172942" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0v34" fill="none" stroke="#61789e" stroke-opacity=".14"/></pattern>
+    <linearGradient id="signal"><stop stop-color="#ff9900"/><stop offset="1" stop-color="#ffce80"/></linearGradient>
+  </defs>
+  <rect width="1200" height="390" rx="26" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="386" rx="24" fill="none" stroke="#486083"/>
+  <ellipse cx="941" cy="196" rx="250" ry="190" fill="url(#halo)"/>
+  <path d="M714 15h449v360H714z" fill="url(#grid)"/>
+  <path d="M58 325h649 M743 325h399" stroke="#405779"/>
+  <path d="M58 325h138" stroke="#ff9900" stroke-width="3"/>
+  <g font-family="system-ui, sans-serif">
+    <circle cx="67" cy="72" r="5" fill="#ff9900"/>
+    <text x="85" y="78" fill="#ffbd59" font-family="monospace" font-size="20" letter-spacing="2">AWS CLOUD PORTFOLIO</text>
+    <text x="56" y="161" fill="#f6f9ff" font-size="70" font-weight="750" letter-spacing="-2">Face Recognition</text>
+    <text x="56" y="234" fill="#f6f9ff" font-size="70" font-weight="750" letter-spacing="-2">Attendance</text>
+    <text x="59" y="282" fill="#c3d0e7" font-size="26">Webcam check-ins and attendance reporting</text>
+    <text x="59" y="358" fill="#c3d0e7" font-family="monospace" font-size="16" letter-spacing="1.1">STREAMLIT  /  REKOGNITION  /  MYSQL</text>
+  </g>
+  <g transform="translate(942 189)">
+    <circle r="119" fill="none" stroke="#47638c" stroke-dasharray="3 8"/>
+    <circle r="101" fill="#13243e" fill-opacity=".83" stroke="#47638c"/>
+    <path d="M-77-45v-30h30m94 0h30v30m0 90v30H47m-94 0h-30V45" stroke="url(#signal)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-46 23 0-53l45 76L0 62z M-46 23h91M0-53v115m-24-68h48m-48 52h48" fill="none" stroke="#7199ca" stroke-width="1.35"/>
+    <g fill="#c5e4ff"><circle cy="-53" r="4"/><circle cx="-46" cy="23" r="4"/><circle cx="45" cy="23" r="4"/><circle cy="62" r="4"/><circle cx="-24" cy="-6" r="4"/><circle cx="24" cy="-6" r="4"/></g>
+    <path d="M-98 13H98" stroke="#ffae31" stroke-width="2" opacity=".9"/>
+    <circle cx="119" r="4" fill="#ff9900"/>
+    <circle cx="-119" r="4" fill="#91c4ff"/>
+  </g>
+</svg>

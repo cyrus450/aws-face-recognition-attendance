@@ -1,0 +1,11 @@
+flowchart TD
+    A["Recognition callback buffers observations"] --> B["Flush after approximately 10 seconds of active frames"]
+    B --> C["Deduplicate by name within the batch and skip Unknown"]
+    C --> D{"AWS config enabled?"}
+    D -- Yes --> E["Insert name, role and server timestamp into RDS"]
+    E --> F["Attempt SNS publish to the configured topic"]
+    D -- No --> G["Push name, role and frame timestamp to Redis or pickle"]
+    E --> H["Read attendance events in Report"]
+    G --> H
+    H --> I["Group by date, name and role"]
+    I --> J["Calculate first seen, last seen, duration and status"]
